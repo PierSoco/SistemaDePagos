@@ -1,0 +1,7 @@
+.fondo{
+    background-color: #7a0909;
+    background-image: url("../../assets/logo.png");
+    background-size: 30%;
+    background-blend-mode: multiply;
+    box-shadow: 0px 0px 15px -2px black;
+}

@@ -1,0 +1,51 @@
+header {
+  width: 100%;
+}
+
+.brand-banner {
+  text-align: center;
+  padding: 1rem 0 0.5rem;
+}
+
+.brand-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.35rem 0.9rem;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: #fff;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(8px);
+}
+
+.brand-chip::before {
+  content: '';
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #4bf3ff;
+  box-shadow: 0 0 12px #4bf3ff;
+}
+
+.brand-title {
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  margin: 0.75rem 0 0.5rem;
+  color: #fff;
+}
+
+.brand-title span {
+  color: var(--robles-secondary);
+  text-shadow: 0 5px 25px rgba(255, 179, 71, 0.45);
+}
+
+.brand-subtitle {
+  margin: 0;
+  color: var(--robles-muted);
+  letter-spacing: 0.03em;
+}

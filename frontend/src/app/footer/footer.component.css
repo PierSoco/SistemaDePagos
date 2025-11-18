@@ -1,0 +1,27 @@
+.footer-shell {
+  text-align: center;
+  margin-top: 2rem;
+}
+
+.footer-line {
+  width: 60%;
+  height: 1px;
+  margin: 0 auto 1rem;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.5), transparent);
+}
+
+.footer-brand {
+  font-size: 1rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  color: #fff;
+  margin: 0 0 0.3rem;
+}
+
+.footer-meta {
+  margin: 0;
+  color: var(--robles-muted);
+  font-size: 0.85rem;
+  letter-spacing: 0.05em;
+}
